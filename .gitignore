@@ -1,3 +1,7 @@
+# Unpublished data
+epsEri_NEID_rvs_fromSamHalverson.txt
+
+
 # Ignore radvel outputs & chains
 *.stat
 *autocorr.csv
