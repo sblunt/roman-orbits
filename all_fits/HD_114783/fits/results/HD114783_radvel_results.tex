@@ -1,0 +1,336 @@
+\documentclass{emulateapj}
+\usepackage{graphicx,textcomp,fancyhdr,hyperref}
+\begin{document}
+\pagestyle{fancy}
+\pagenumbering{gobble}
+\chead{Summary of \texttt{RadVel} results for HD114783 }
+
+% Model comparison table
+
+
+% Table of best fit parameters
+\begin{deluxetable}{lrrr}
+\tablecaption{ MCMC Posteriors }
+\tablehead{
+  \colhead{Parameter} & 
+  \colhead{Credible Interval} & 
+  \colhead{Maximum Likelihood} & 
+  \colhead{Units}
+}
+\startdata
+\sidehead{\bf{Modified MCMC Step Parameters}}
+
+  $P_{b}$ & $492.68^{+0.25}_{-0.24}$ & $492.7$ & days \\
+
+  $T\rm{conj}_{b}$ & $2453806.4\pm 1.9$ & $2453806.3$ & JD \\
+
+  $T\rm{peri}_{b}$ & $2453833.0\pm 7.9$ & $2453832.8$ & JD \\
+
+  $e_{b}$ & $0.116\pm 0.011$ & $0.116$ &  \\
+
+  $\omega_{b}$ & $2.0\pm 0.1$ & $2.0$ & radians \\
+
+  $K_{b}$ & $29.15^{+0.31}_{-0.3}$ & $29.13$ & m s$^{-1}$ \\
+
+  $P_{c}$ & $4447^{+110}_{-94}$ & $4407$ & days \\
+
+  $T\rm{conj}_{c}$ & $2459339^{+140}_{-120}$ & $2459295$ & JD \\
+
+  $T\rm{peri}_{c}$ & $2460351^{+300}_{-410}$ & $2460283$ & JD \\
+
+  $e_{c}$ & $0.088^{+0.042}_{-0.043}$ & $0.072$ &  \\
+
+  $\omega_{c}$ & $-3.15^{+0.44}_{-0.53}$ & $3$ & radians \\
+
+  $K_{c}$ & $9.4^{+0.43}_{-0.42}$ & $9.43$ & m s$^{-1}$ \\
+
+\hline
+\sidehead{\bf{Orbital Parameters}}
+
+  $P_{b}$ & $492.68^{+0.25}_{-0.24}$ & $492.7$ & days \\
+
+  $T\rm{conj}_{b}$ & $2453806.4\pm 1.9$ & $2453806.3$ & JD \\
+
+  $T\rm{peri}_{b}$ & $2453833.0\pm 7.9$ & $2453832.8$ & JD \\
+
+  $e_{b}$ & $0.116\pm 0.011$ & $0.116$ &  \\
+
+  $\omega_{b}$ & $2.0\pm 0.1$ & $2.0$ & radians \\
+
+  $K_{b}$ & $29.15^{+0.31}_{-0.3}$ & $29.13$ & m s$^{-1}$ \\
+
+  $P_{c}$ & $4447^{+110}_{-94}$ & $4407$ & days \\
+
+  $T\rm{conj}_{c}$ & $2459339^{+140}_{-120}$ & $2459295$ & JD \\
+
+  $T\rm{peri}_{c}$ & $2460351^{+300}_{-410}$ & $2460283$ & JD \\
+
+  $e_{c}$ & $0.088^{+0.042}_{-0.043}$ & $0.072$ &  \\
+
+  $\omega_{c}$ & $-3.15^{+0.44}_{-0.53}$ & $3$ & radians \\
+
+  $K_{c}$ & $9.4^{+0.43}_{-0.42}$ & $9.43$ & m s$^{-1}$ \\
+
+\hline
+\sidehead{\bf{Other Parameters}}
+
+  $\gamma_{\rm HIRES-pre}$ & $-5.5^{+0.87}_{-1.0}$ & $-5.2$ & m s$-1$ \\
+
+  $\gamma_{\rm HIRES-post}$ & $-5.69^{+0.42}_{-0.41}$ & $-5.76$ & m s$-1$ \\
+
+  $\gamma_{\rm HARPS-pre}$ & $-8.86\pm 0.55$ & $-8.92$ & m s$-1$ \\
+
+  $\gamma_{\rm HARPS-post}$ & $-5\pm 1$ & $-5$ & m s$-1$ \\
+
+  $\dot{\gamma}$ & $\equiv0.0$ & $\equiv0.0$ & m s$^{-1}$ d$^{-1}$ \\
+
+  $\ddot{\gamma}$ & $\equiv0.0$ & $\equiv0.0$ & m s$^{-1}$ d$^{-2}$ \\
+
+  $\sigma_{\rm HIRES-pre}$ & $3.66^{+0.51}_{-0.43}$ & $3.44$ & $\rm m\ s^{-1}$ \\
+
+  $\sigma_{\rm HIRES-post}$ & $2.95^{+0.27}_{-0.25}$ & $2.82$ & $\rm m\ s^{-1}$ \\
+
+  $\sigma_{\rm HARPS-pre}$ & $1.67^{+0.3}_{-0.24}$ & $1.54$ & $\rm m\ s^{-1}$ \\
+
+  $\sigma_{\rm HARPS-post}$ & $0.88^{+1.2}_{-0.55}$ & $0.1$ & $\rm m\ s^{-1}$ \\
+
+\enddata
+\tablenotetext{}{ 102000 links saved}
+\tablenotetext{}{
+  Reference epoch for $\gamma$,$\dot{\gamma}$,$\ddot{\gamma}$: 2454908.4790155 
+}
+\label{tab:params}
+\end{deluxetable}
+
+% Table of derived parameters
+\begin{deluxetable}{lrrr}
+\tablecaption{ Derived Posteriors }
+\tablehead{
+  \colhead{Parameter} &
+  \colhead{Credible Interval} &
+  \colhead{Maximum Likelihood} &
+  \colhead{Units}
+}
+\startdata
+
+  $a_b$ & $1.158^{+0.015}_{-0.016}$ & $1.16$ &  AU \\
+
+  $M_b\sin i$ & $1.013\pm 0.029$ & $1.016$ & M$_{\rm Jup}$ \\
+
+  $a_c$ & $5.023^{+0.11}_{-0.098}$ & $5.044$ &  AU \\
+
+  $M_c\sin i$ & $0.682^{+0.036}_{-0.035}$ & $0.684$ & M$_{\rm Jup}$ \\
+
+\enddata
+\end{deluxetable}
+
+% Summary of priors
+\begin{deluxetable}{l}
+\tablecaption{ Summary of Priors }
+\tablehead{}
+\startdata
+
+  $e_{b}$ constrained to be $<0.99$ \\\\
+$e_{c}$ constrained to be $<0.99$ \\ \\
+
+  $K$ constrained to be $>0$\\ \\
+
+  Bounded prior: $0.1 < \sigma_{\rm HIRES-pre} < 10.0$\\ \\
+
+  Bounded prior: $0.1 < \sigma_{\rm HIRES-post} < 10.0$\\ \\
+
+  Bounded prior: $0.1 < \sigma_{\rm HARPS-pre} < 10.0$\\ \\
+
+  Bounded prior: $0.1 < \sigma_{\rm HARPS-post} < 10.0$\\ \\
+
+\enddata
+\end{deluxetable}
+
+% Table of Final Convergence Criterion
+\begin{deluxetable}{lrrr}
+\tablecaption{ Final Convergence Criterion }
+\tablehead{
+  \colhead{Criterion} &
+  \colhead{Final Value}
+}
+\startdata
+
+  minAfactor & $ 64.057$ \\
+
+  maxArchange & $  0.008$ \\
+
+  maxGR & $  1.002$ \\
+
+  minTz & $12370.784$ \\
+
+\enddata
+\end{deluxetable}
+
+% Table of RV data
+\begin{deluxetable}{lrrc}
+\tablecaption{ Radial Velocities }
+\tablehead{
+  \colhead{Time} & 
+  \colhead{RV} & 
+  \colhead{RV Unc.} & 
+  \colhead{Inst.} \\
+  \colhead{(JD)} & 
+  \colhead{(m s$^{-1}$)} & 
+  \colhead{(m s$^{-1}$)} & 
+  \colhead{}
+}
+\startdata
+
+  2453050.83783 & -2.97 & 0.88 & HARPS-pre \\
+
+  2453167.47417 & 24.77 & 0.38 & HARPS-pre \\
+
+  2453202.53965 & 24.65 & 0.91 & HARPS-pre \\
+
+  2453203.50951 & 24.53 & 0.89 & HARPS-pre \\
+
+  2453205.49112 & 23.76 & 0.90 & HARPS-pre \\
+
+  2453217.48955 & 29.27 & 0.91 & HARPS-pre \\
+
+  2453218.52148 & 30.55 & 0.92 & HARPS-pre \\
+
+  2453400.86976 & -30.60 & 0.81 & HARPS-pre \\
+
+  2453402.81137 & -32.78 & 0.81 & HARPS-pre \\
+
+  2453403.78890 & -32.27 & 0.89 & HARPS-pre \\
+
+  2453405.90084 & -30.08 & 0.89 & HARPS-pre \\
+
+  2453406.87474 & -30.16 & 0.82 & HARPS-pre \\
+
+  2453408.88365 & -31.38 & 0.90 & HARPS-pre \\
+
+  2453409.79941 & -34.21 & 0.77 & HARPS-pre \\
+
+  2453410.84835 & -31.23 & 0.92 & HARPS-pre \\
+
+  2453411.87107 & -31.02 & 0.91 & HARPS-pre \\
+
+  2453412.87715 & -30.68 & 0.76 & HARPS-pre \\
+
+  2456700.77666 & 9.70 & 0.50 & HARPS-pre \\
+
+  2456702.77407 & 11.37 & 0.63 & HARPS-pre \\
+
+  2456703.80525 & 6.73 & 0.56 & HARPS-pre \\
+
+  2456704.80064 & 7.39 & 0.57 & HARPS-pre \\
+
+  2456737.83288 & -2.26 & 0.93 & HARPS-pre \\
+
+  2456740.68649 & -3.79 & 0.71 & HARPS-pre \\
+
+  2456744.85412 & -5.47 & 0.64 & HARPS-pre \\
+
+  2456756.73742 & -9.54 & 0.74 & HARPS-pre \\
+
+  2456758.71675 & -11.35 & 0.76 & HARPS-pre \\
+
+  2456760.69707 & -12.51 & 0.55 & HARPS-pre \\
+
+  2456808.65539 & -30.40 & 0.97 & HARPS-pre \\
+
+  2456811.62898 & -30.60 & 0.93 & HARPS-pre \\
+
+  2457050.86637 & 5.15 & 0.87 & HARPS-pre \\
+
+  2457079.78696 & 12.34 & 0.75 & HARPS-pre \\
+
+  2457082.85433 & 14.02 & 0.86 & HARPS-pre \\
+
+  2457101.82340 & 20.05 & 0.90 & HARPS-pre \\
+
+  2457137.66316 & 22.24 & 0.75 & HARPS-pre \\
+
+  2457141.58418 & 18.51 & 0.75 & HARPS-pre \\
+
+  2457147.75080 & 21.97 & 0.96 & HARPS-pre \\
+
+  2457201.50777 & 11.84 & 0.74 & HARPS-post \\
+
+  2457204.57321 & 13.03 & 0.81 & HARPS-post \\
+
+  2457462.68029 & -12.90 & 0.53 & HARPS-post \\
+
+  2457465.66961 & -11.95 & 0.51 & HARPS-post \\
+
+  2450983.79169 & -26.15 & 1.15 & HIRES-pre \\
+
+  2451200.09416 & 25.39 & 1.24 & HIRES-pre \\
+
+  2451310.92850 & 7.76 & 1.44 & HIRES-pre \\
+
+  2451370.81213 & -20.50 & 1.27 & HIRES-pre \\
+
+  2451551.16765 & -15.17 & 1.20 & HIRES-pre \\
+
+  2451552.15486 & -13.97 & 1.27 & HIRES-pre \\
+
+  2451581.11867 & -1.87 & 1.29 & HIRES-pre \\
+
+  2451582.08534 & -2.31 & 1.24 & HIRES-pre \\
+
+  2451583.06435 & -2.30 & 1.28 & HIRES-pre \\
+
+  2451584.10432 & -3.16 & 1.29 & HIRES-pre \\
+
+\tablecomments{ Only the first 50 of 181 RVs are displayed in this table. \
+Use \texttt{radvel table -t rv} to save the full \LaTeX\ table as a separate file. }
+\enddata
+\end{deluxetable}
+
+% Multi-panel figure
+ 
+\begin{figure*}[!h]
+\centering 
+
+\includegraphics[height=8.0in,width=6.0in,keepaspectratio]{HD114783_radvel_rv_multipanel.pdf}
+\caption{ Best-fit 2-planet Keplerian orbital model
+  for HD114783. The maximum likelihood model is plotted while
+  the orbital parameters listed in Table \ref{tab:params} are the
+  median values of the posterior distributions.  The thin blue line is
+  the best fit 2-planet model. We add in quadrature
+  the RV jitter term(s) listed in Table \ref{tab:params} with the
+  measurement uncertainties for all RVs.  {\bf b)} Residuals to the
+  best fit 2-planet model. {\bf c)} RVs phase-folded
+  to the ephemeris of planet b. The Keplerian orbital models for all
+  other planets (if any) have been subtracted.  The small point colors
+  and symbols are the same as in panel {\bf a}.  Red circles (if
+  present) are the same velocities binned in 0.08 units of orbital
+  phase.  The phase-folded model for planet b is shown as the blue
+  line.}
+\end{figure*}
+ 
+
+% Corner plot
+ 
+\begin{figure*}[!h]
+\centering
+
+\includegraphics[height=8.0in,width=6.0in,keepaspectratio]{HD114783_radvel_corner.pdf}
+\caption{Posterior distributions for all free parameters.}
+\end{figure*} 
+
+% Corner plot for derived parameters
+ 
+\begin{figure*}[!h]
+\centering
+
+\includegraphics[height=8.0in,width=6.0in,keepaspectratio]{HD114783_radvel_corner_derived_pars.pdf}
+\caption{Posterior distributions for all derived parameters.}
+\end{figure*} 
+
+\lfoot{
+  \footnotesize{
+    Report produced by \texttt{RadVel} v1.4.11: 
+    \href{http://radvel.readthedocs.io}{http://radvel.readthedocs.io}
+  }
+}
+\end{document}

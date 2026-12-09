@@ -1,0 +1,307 @@
+\documentclass{emulateapj}
+\usepackage{graphicx,textcomp,fancyhdr,hyperref}
+\begin{document}
+\pagestyle{fancy}
+\pagenumbering{gobble}
+\chead{Summary of \texttt{RadVel} results for HD154345 }
+
+% Model comparison table
+
+
+% Table of best fit parameters
+\begin{deluxetable}{lrrr}
+\tablecaption{ MCMC Posteriors }
+\tablehead{
+  \colhead{Parameter} & 
+  \colhead{Credible Interval} & 
+  \colhead{Maximum Likelihood} & 
+  \colhead{Units}
+}
+\startdata
+\sidehead{\bf{Modified MCMC Step Parameters}}
+
+  $P_{b}$ & $3121\pm 33$ & $3123$ & days \\
+
+  $T\rm{conj}_{b}$ & $2459353^{+50}_{-48}$ & $2459354$ & JD \\
+
+  $T\rm{peri}_{b}$ & $2458205^{+2400}_{-240}$ & $2458031$ & JD \\
+
+  $e_{b}$ & $0.044^{+0.026}_{-0.025}$ & $0.05$ &  \\
+
+  $\omega_{b}$ & $-1.08^{+0.55}_{-0.64}$ & $-1.13$ & radians \\
+
+  $K_{b}$ & $16.4\pm 0.41$ & $16.33$ & m s$^{-1}$ \\
+
+\hline
+\sidehead{\bf{Orbital Parameters}}
+
+  $P_{b}$ & $3121\pm 33$ & $3123$ & days \\
+
+  $T\rm{conj}_{b}$ & $2459353^{+50}_{-48}$ & $2459354$ & JD \\
+
+  $T\rm{peri}_{b}$ & $2458205^{+2400}_{-240}$ & $2458031$ & JD \\
+
+  $e_{b}$ & $0.044^{+0.026}_{-0.025}$ & $0.05$ &  \\
+
+  $\omega_{b}$ & $-1.08^{+0.55}_{-0.64}$ & $-1.13$ & radians \\
+
+  $K_{b}$ & $16.4\pm 0.41$ & $16.33$ & m s$^{-1}$ \\
+
+\hline
+\sidehead{\bf{Other Parameters}}
+
+  $\gamma_{\rm sophie}$ & $-12.7^{+9.0}_{-8.9}$ & $-12.3$ & m s$-1$ \\
+
+  $\gamma_{\rm hiresk}$ & $-0.5\pm 1.5$ & $-0.6$ & m s$-1$ \\
+
+  $\gamma_{\rm hiresj}$ & $-3.41\pm 0.35$ & $-3.35$ & m s$-1$ \\
+
+  $\gamma_{\rm elodie}$ & $-7.8^{+4.2}_{-4.0}$ & $-7.8$ & m s$-1$ \\
+
+  $\dot{\gamma}$ & $-0.0012\pm 0.00025$ & $-0.00121$ & m s$^{-1}$ d$^{-1}$ \\
+
+  $\ddot{\gamma}$ & $\equiv0.0$ & $\equiv0.0$ & m s$^{-1}$ d$^{-2}$ \\
+
+  $\sigma_{\rm sophie}$ & $27.5^{+9.3}_{-5.9}$ & $23.3$ & $\rm m\ s^{-1}$ \\
+
+  $\sigma_{\rm hiresk}$ & $6.49^{+1.2}_{-0.88}$ & $6$ & $\rm m\ s^{-1}$ \\
+
+  $\sigma_{\rm hiresj}$ & $2.94^{+0.2}_{-0.19}$ & $2.9$ & $\rm m\ s^{-1}$ \\
+
+  $\sigma_{\rm elodie}$ & $23.4^{+3.7}_{-3.1}$ & $22.4$ & $\rm m\ s^{-1}$ \\
+
+\enddata
+\tablenotetext{}{ 41600 links saved}
+\tablenotetext{}{
+  Reference epoch for $\gamma$,$\dot{\gamma}$,$\ddot{\gamma}$: 2454732.072203139 
+}
+\label{tab:params}
+\end{deluxetable}
+
+% Table of derived parameters
+\begin{deluxetable}{lrrr}
+\tablecaption{ Derived Posteriors }
+\tablehead{
+  \colhead{Parameter} &
+  \colhead{Credible Interval} &
+  \colhead{Maximum Likelihood} &
+  \colhead{Units}
+}
+\startdata
+
+  $M_b\sin i$ & $1.081^{+0.078}_{-0.079}$ & $1.13$ & M$_{\rm Jup}$ \\
+
+  $a_b$ & $4.01^{+0.14}_{-0.15}$ & $4.16$ &  AU \\
+
+\enddata
+\end{deluxetable}
+
+% Summary of priors
+\begin{deluxetable}{l}
+\tablecaption{ Summary of Priors }
+\tablehead{}
+\startdata
+
+  $e_{b}$ constrained to be $<0.99$ \\ \\
+
+  $K$ constrained to be $>0$\\ \\
+
+  Bounded prior: $0.0 < \sigma_{\rm elodie} < 200.0$\\ \\
+
+  Bounded prior: $0.0 < \sigma_{\rm hiresj} < 200.0$\\ \\
+
+  Bounded prior: $0.0 < \sigma_{\rm hiresk} < 200.0$\\ \\
+
+  Bounded prior: $0.0 < \sigma_{\rm sophie} < 200.0$\\ \\
+
+\enddata
+\end{deluxetable}
+
+% Table of Final Convergence Criterion
+\begin{deluxetable}{lrrr}
+\tablecaption{ Final Convergence Criterion }
+\tablehead{
+  \colhead{Criterion} &
+  \colhead{Final Value}
+}
+\startdata
+
+  minAfactor & $ 47.106$ \\
+
+  maxArchange & $  0.021$ \\
+
+  maxGR & $  1.003$ \\
+
+  minTz & $8916.779$ \\
+
+\enddata
+\end{deluxetable}
+
+% Table of RV data
+\begin{deluxetable}{lrrc}
+\tablecaption{ Radial Velocities }
+\tablehead{
+  \colhead{Time} & 
+  \colhead{RV} & 
+  \colhead{RV Unc.} & 
+  \colhead{Inst.} \\
+  \colhead{(JD)} & 
+  \colhead{(m s$^{-1}$)} & 
+  \colhead{(m s$^{-1}$)} & 
+  \colhead{}
+}
+\startdata
+
+  2450796.70270 & -5.26 & 9.00 & elodie \\
+
+  2450822.59530 & -34.26 & 9.00 & elodie \\
+
+  2450823.59750 & -32.26 & 9.00 & elodie \\
+
+  2450824.59000 & -25.26 & 9.00 & elodie \\
+
+  2450859.52380 & -19.26 & 9.00 & elodie \\
+
+  2450888.49420 & -42.76 & 7.07 & elodie \\
+
+  2450908.39060 & -32.26 & 9.00 & elodie \\
+
+  2450942.37900 & -45.26 & 9.00 & elodie \\
+
+  2450972.34880 & -54.26 & 9.00 & elodie \\
+
+  2451153.72040 & -8.26 & 12.00 & elodie \\
+
+  2451177.62610 & -23.26 & 10.00 & elodie \\
+
+  2451234.51360 & -57.26 & 10.00 & elodie \\
+
+  2451507.69750 & -11.26 & 9.00 & elodie \\
+
+  2451562.57770 & -5.26 & 13.00 & elodie \\
+
+  2451623.44230 & -40.26 & 10.00 & elodie \\
+
+  2451626.41540 & -15.26 & 11.00 & elodie \\
+
+  2451655.37180 & -9.26 & 10.00 & elodie \\
+
+  2451953.65880 & 64.74 & 17.00 & elodie \\
+
+  2451954.57500 & 5.74 & 12.00 & elodie \\
+
+  2451955.52670 & 7.74 & 11.00 & elodie \\
+
+  2451956.49000 & 10.74 & 10.00 & elodie \\
+
+  2451978.48600 & -42.26 & 33.00 & elodie \\
+
+  2451979.46550 & -26.26 & 11.00 & elodie \\
+
+  2452007.35270 & 31.74 & 12.00 & elodie \\
+
+  2452008.38870 & 17.74 & 13.00 & elodie \\
+
+  2452009.47000 & -4.26 & 19.00 & elodie \\
+
+  2452010.43190 & -8.26 & 13.00 & elodie \\
+
+  2452033.36360 & 37.74 & 14.00 & elodie \\
+
+  2452038.38040 & 6.74 & 10.00 & elodie \\
+
+  2452248.72526 & 80.62 & 12.86 & elodie \\
+
+  2452252.69881 & 42.81 & 9.06 & elodie \\
+
+  2452356.45046 & 46.04 & 13.07 & elodie \\
+
+  2452358.43760 & 52.74 & 11.00 & elodie \\
+
+  2452388.41390 & 5.74 & 10.00 & elodie \\
+
+  2452649.68980 & -20.26 & 15.00 & elodie \\
+
+  2452677.55470 & 3.74 & 11.00 & elodie \\
+
+  2452719.43880 & -14.26 & 8.00 & elodie \\
+
+  2452996.58680 & -4.26 & 15.00 & elodie \\
+
+  2453726.63150 & 18.74 & 13.00 & elodie \\
+
+  2453750.72660 & 10.74 & 16.00 & elodie \\
+
+  2453756.57870 & -14.26 & 14.00 & elodie \\
+
+  2453842.36680 & 16.74 & 13.00 & elodie \\
+
+  2453428.21676 & -9.41 & 0.40 & hiresj \\
+
+  2453547.96856 & -11.12 & 0.36 & hiresj \\
+
+  2453604.76488 & -18.79 & 0.39 & hiresj \\
+
+  2453777.15535 & -22.87 & 1.12 & hiresj \\
+
+  2453807.07726 & -24.24 & 0.83 & hiresj \\
+
+  2453931.98083 & -14.92 & 0.36 & hiresj \\
+
+  2453932.87895 & -22.54 & 0.39 & hiresj \\
+
+  2454248.02705 & -20.39 & 1.17 & hiresj \\
+
+\tablecomments{ Only the first 50 of 223 RVs are displayed in this table. \
+Use \texttt{radvel table -t rv} to save the full \LaTeX\ table as a separate file. }
+\enddata
+\end{deluxetable}
+
+% Multi-panel figure
+ 
+\begin{figure*}[!h]
+\centering 
+
+\includegraphics[height=8.0in,width=6.0in,keepaspectratio]{HD154345_radvel_rv_multipanel.pdf}
+\caption{ Best-fit 1-planet Keplerian orbital model
+  for HD154345. The maximum likelihood model is plotted while
+  the orbital parameters listed in Table \ref{tab:params} are the
+  median values of the posterior distributions.  The thin blue line is
+  the best fit 1-planet model. We add in quadrature
+  the RV jitter term(s) listed in Table \ref{tab:params} with the
+  measurement uncertainties for all RVs.  {\bf b)} Residuals to the
+  best fit 1-planet model. {\bf c)} RVs phase-folded
+  to the ephemeris of planet b. The Keplerian orbital models for all
+  other planets (if any) have been subtracted.  The small point colors
+  and symbols are the same as in panel {\bf a}.  Red circles (if
+  present) are the same velocities binned in 0.08 units of orbital
+  phase.  The phase-folded model for planet b is shown as the blue
+  line.}
+\end{figure*}
+ 
+
+% Corner plot
+ 
+\begin{figure*}[!h]
+\centering
+
+\includegraphics[height=8.0in,width=6.0in,keepaspectratio]{HD154345_radvel_corner.pdf}
+\caption{Posterior distributions for all free parameters.}
+\end{figure*} 
+
+% Corner plot for derived parameters
+ 
+\begin{figure*}[!h]
+\centering
+
+\includegraphics[height=8.0in,width=6.0in,keepaspectratio]{HD154345_radvel_corner_derived_pars.pdf}
+\caption{Posterior distributions for all derived parameters.}
+\end{figure*} 
+
+\lfoot{
+  \footnotesize{
+    Report produced by \texttt{RadVel} v1.4.11: 
+    \href{http://radvel.readthedocs.io}{http://radvel.readthedocs.io}
+  }
+}
+\end{document}

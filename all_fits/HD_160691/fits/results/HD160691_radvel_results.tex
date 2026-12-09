@@ -1,0 +1,412 @@
+\documentclass{emulateapj}
+\usepackage{graphicx,textcomp,fancyhdr,hyperref}
+\begin{document}
+\pagestyle{fancy}
+\pagenumbering{gobble}
+\chead{Summary of \texttt{RadVel} results for HD160691 }
+
+% Model comparison table
+
+
+% Table of best fit parameters
+\begin{deluxetable}{lrrr}
+\tablecaption{ MCMC Posteriors }
+\tablehead{
+  \colhead{Parameter} & 
+  \colhead{Credible Interval} & 
+  \colhead{Maximum Likelihood} & 
+  \colhead{Units}
+}
+\startdata
+\sidehead{\bf{Modified MCMC Step Parameters}}
+
+  $P_{b}$ & $644.77\pm 0.26$ & $644.77$ & days \\
+
+  $T\rm{conj}_{b}$ & $2452472.9\pm 2.1$ & $2452472$ & JD \\
+
+  $T\rm{peri}_{b}$ & $2452354^{+12}_{-11}$ & $2452349$ & JD \\
+
+  $e_{b}$ & $0.0632^{+0.0092}_{-0.0087}$ & $0.0658$ &  \\
+
+  $\omega_{b}$ & $0.29^{+0.12}_{-0.11}$ & $0.25$ & radians \\
+
+  $K_{b}$ & $35.5\pm 0.19$ & $35.6$ & m s$^{-1}$ \\
+
+  $P_{c}$ & $9.63935^{+0.00071}_{-0.0007}$ & $9.63936$ & days \\
+
+  $T\rm{conj}_{c}$ & $2400049\pm 4$ & $2400049$ & JD \\
+
+  $T\rm{peri}_{c}$ & $2400051.2\pm 4.1$ & $2400051.2$ & JD \\
+
+  $e_{c}$ & $0.149^{+0.057}_{-0.059}$ & $0.14$ &  \\
+
+  $\omega_{c}$ & $-2.87^{+0.46}_{-0.44}$ & $-2.9$ & radians \\
+
+  $K_{c}$ & $2.92\pm 0.19$ & $3.0$ & m s$^{-1}$ \\
+
+  $P_{d}$ & $308.78\pm 0.21$ & $308.87$ & days \\
+
+  $T\rm{conj}_{d}$ & $2452632.1^{+1.9}_{-2.0}$ & $2452631.7$ & JD \\
+
+  $T\rm{peri}_{d}$ & $2452716^{+10}_{-11}$ & $2452718$ & JD \\
+
+  $e_{d}$ & $0.071^{+0.014}_{-0.013}$ & $0.073$ &  \\
+
+  $\omega_{d}$ & $-2.88^{+0.21}_{-0.22}$ & $-2.81$ & radians \\
+
+  $K_{d}$ & $13.14\pm 0.29$ & $13.23$ & m s$^{-1}$ \\
+
+  $P_{e}$ & $4040^{+20}_{-19}$ & $4037$ & days \\
+
+  $T\rm{conj}_{e}$ & $2453274\pm 12$ & $2453274$ & JD \\
+
+  $T\rm{peri}_{e}$ & $2453244^{+240}_{-230}$ & $2453254$ & JD \\
+
+  $e_{e}$ & $0.029^{+0.011}_{-0.012}$ & $0.031$ &  \\
+
+  $\omega_{e}$ & $1.51\pm 0.37$ & $1.54$ & radians \\
+
+  $K_{e}$ & $21.79^{+0.23}_{-0.24}$ & $21.79$ & m s$^{-1}$ \\
+
+\hline
+\sidehead{\bf{Orbital Parameters}}
+
+  $P_{b}$ & $644.77\pm 0.26$ & $644.77$ & days \\
+
+  $T\rm{conj}_{b}$ & $2452472.9\pm 2.1$ & $2452472$ & JD \\
+
+  $T\rm{peri}_{b}$ & $2452354^{+12}_{-11}$ & $2452349$ & JD \\
+
+  $e_{b}$ & $0.0632^{+0.0092}_{-0.0087}$ & $0.0658$ &  \\
+
+  $\omega_{b}$ & $0.29^{+0.12}_{-0.11}$ & $0.25$ & radians \\
+
+  $K_{b}$ & $35.5\pm 0.19$ & $35.6$ & m s$^{-1}$ \\
+
+  $P_{c}$ & $9.63935^{+0.00071}_{-0.0007}$ & $9.63936$ & days \\
+
+  $T\rm{conj}_{c}$ & $2400049\pm 4$ & $2400049$ & JD \\
+
+  $T\rm{peri}_{c}$ & $2400051.2\pm 4.1$ & $2400051.2$ & JD \\
+
+  $e_{c}$ & $0.149^{+0.057}_{-0.059}$ & $0.14$ &  \\
+
+  $\omega_{c}$ & $-2.87^{+0.46}_{-0.44}$ & $-2.9$ & radians \\
+
+  $K_{c}$ & $2.92\pm 0.19$ & $3.0$ & m s$^{-1}$ \\
+
+  $P_{d}$ & $308.78\pm 0.21$ & $308.87$ & days \\
+
+  $T\rm{conj}_{d}$ & $2452632.1^{+1.9}_{-2.0}$ & $2452631.7$ & JD \\
+
+  $T\rm{peri}_{d}$ & $2452716^{+10}_{-11}$ & $2452718$ & JD \\
+
+  $e_{d}$ & $0.071^{+0.014}_{-0.013}$ & $0.073$ &  \\
+
+  $\omega_{d}$ & $-2.88^{+0.21}_{-0.22}$ & $-2.81$ & radians \\
+
+  $K_{d}$ & $13.14\pm 0.29$ & $13.23$ & m s$^{-1}$ \\
+
+  $P_{e}$ & $4040^{+20}_{-19}$ & $4037$ & days \\
+
+  $T\rm{conj}_{e}$ & $2453274\pm 12$ & $2453274$ & JD \\
+
+  $T\rm{peri}_{e}$ & $2453244^{+240}_{-230}$ & $2453254$ & JD \\
+
+  $e_{e}$ & $0.029^{+0.011}_{-0.012}$ & $0.031$ &  \\
+
+  $\omega_{e}$ & $1.51\pm 0.37$ & $1.54$ & radians \\
+
+  $K_{e}$ & $21.79^{+0.23}_{-0.24}$ & $21.79$ & m s$^{-1}$ \\
+
+\hline
+\sidehead{\bf{Other Parameters}}
+
+  $\gamma_{\rm ucles}$ & $0.17^{+0.22}_{-0.21}$ & $0.2$ & m s$-1$ \\
+
+  $\gamma_{\rm pfspre}$ & $-4.51^{+0.98}_{-0.99}$ & $-4$ & m s$-1$ \\
+
+  $\gamma_{\rm pfspost}$ & $-7.7^{+3.4}_{-3.9}$ & $-7.5$ & m s$-1$ \\
+
+  $\gamma_{\rm harps1}$ & $1.98^{+0.53}_{-0.55}$ & $1.94$ & m s$-1$ \\
+
+  $\gamma_{\rm harps0-sep}$ & $2.3\pm 0.21$ & $2.3$ &  \\
+
+  $\gamma_{\rm harps0}$ & $-9345.24^{+0.56}_{-0.55}$ & $-9345.31$ & m s$-1$ \\
+
+  $\gamma_{\rm coralie}$ & $-9378.8\pm 1.1$ & $-9378.9$ & m s$-1$ \\
+
+  $\dot{\gamma}$ & $\equiv0.0$ & $\equiv0.0$ & m s$^{-1}$ d$^{-1}$ \\
+
+  $\ddot{\gamma}$ & $\equiv0.0$ & $\equiv0.0$ & m s$^{-1}$ d$^{-2}$ \\
+
+  $\sigma_{\rm ucles}$ & $2.47^{+0.18}_{-0.17}$ & $2.37$ & $\rm m\ s^{-1}$ \\
+
+  $\sigma_{\rm pfspre}$ & $3.09^{+0.99}_{-0.69}$ & $2.66$ & $\rm m\ s^{-1}$ \\
+
+  $\sigma_{\rm pfspost}$ & $4.3^{+10.0}_{-3.1}$ & $0.1$ & $\rm m\ s^{-1}$ \\
+
+  $\sigma_{\rm harps1}$ & $3.91^{+0.42}_{-0.37}$ & $3.8$ & $\rm m\ s^{-1}$ \\
+
+  $\sigma_{\rm harps0-sep}$ & $2.18^{+0.15}_{-0.14}$ & $2.1$ &  \\
+
+  $\sigma_{\rm harps0}$ & $1.61^{+0.53}_{-0.44}$ & $1.38$ & $\rm m\ s^{-1}$ \\
+
+  $\sigma_{\rm coralie}$ & $5.25^{+1.0}_{-0.89}$ & $5.01$ & $\rm m\ s^{-1}$ \\
+
+\enddata
+\tablenotetext{}{ 208352 links saved}
+\tablenotetext{}{
+  Reference epoch for $\gamma$,$\dot{\gamma}$,$\ddot{\gamma}$: 2454799.4742986616 
+}
+\label{tab:params}
+\end{deluxetable}
+
+% Table of derived parameters
+\begin{deluxetable}{lrrr}
+\tablecaption{ Derived Posteriors }
+\tablehead{
+  \colhead{Parameter} &
+  \colhead{Credible Interval} &
+  \colhead{Maximum Likelihood} &
+  \colhead{Units}
+}
+\startdata
+
+  $a_b$ & $1.5221^{+0.0089}_{-0.009}$ & $1.5141$ &  AU \\
+
+  $M_b\sin i$ & $1.635\pm 0.021$ & $1.621$ & M$_{\rm Jup}$ \\
+
+  $a_d$ & $0.09233^{+0.00054}_{-0.00055}$ & $0.09186$ &  AU \\
+
+  $M_d\sin i$ & $10.39^{+0.68}_{-0.67}$ & $10.21$ & M$_{\oplus}$ \\
+
+  $a_e$ & $0.9314^{+0.0054}_{-0.0055}$ & $0.9268$ &  AU \\
+
+  $M_e\sin i$ & $0.473\pm 0.012$ & $0.46$ & M$_{\rm Jup}$ \\
+
+  $a_c$ & $5.173^{+0.034}_{-0.035}$ & $5.138$ &  AU \\
+
+  $M_c\sin i$ & $1.853\pm 0.029$ & $1.823$ & M$_{\rm Jup}$ \\
+
+\enddata
+\end{deluxetable}
+
+% Summary of priors
+\begin{deluxetable}{l}
+\tablecaption{ Summary of Priors }
+\tablehead{}
+\startdata
+
+  $e_{b}$ constrained to be $<0.99$ \\\\
+$e_{c}$ constrained to be $<0.99$ \\\\
+$e_{d}$ constrained to be $<0.99$ \\\\
+$e_{e}$ constrained to be $<0.99$ \\ \\
+
+  $K$ constrained to be $>0$\\ \\
+
+  Bounded prior: $0.1 < \sigma_{\rm coralie} < 2000.0$\\ \\
+
+  Bounded prior: $0.1 < \sigma_{\rm harps0} < 2000.0$\\ \\
+
+  Bounded prior: $0.1 < \sigma_{\rm harps0-sep} < 2000.0$\\ \\
+
+  Bounded prior: $0.1 < \sigma_{\rm harps1} < 2000.0$\\ \\
+
+  Bounded prior: $0.1 < \sigma_{\rm pfspost} < 2000.0$\\ \\
+
+  Bounded prior: $0.1 < \sigma_{\rm pfspre} < 2000.0$\\ \\
+
+  Bounded prior: $0.1 < \sigma_{\rm ucles} < 2000.0$\\ \\
+
+\enddata
+\end{deluxetable}
+
+% Table of Final Convergence Criterion
+\begin{deluxetable}{lrrr}
+\tablecaption{ Final Convergence Criterion }
+\tablehead{
+  \colhead{Criterion} &
+  \colhead{Final Value}
+}
+\startdata
+
+  minAfactor & $ 80.139$ \\
+
+  maxArchange & $  0.004$ \\
+
+  maxGR & $  1.004$ \\
+
+  minTz & $6514.750$ \\
+
+\enddata
+\end{deluxetable}
+
+% Table of RV data
+\begin{deluxetable}{lrrc}
+\tablecaption{ Radial Velocities }
+\tablehead{
+  \colhead{Time} & 
+  \colhead{RV} & 
+  \colhead{RV Unc.} & 
+  \colhead{Inst.} \\
+  \colhead{(JD)} & 
+  \colhead{(m s$^{-1}$)} & 
+  \colhead{(m s$^{-1}$)} & 
+  \colhead{}
+}
+\startdata
+
+  2451298.86280 & -9401.30 & 3.60 & coralie \\
+
+  2451299.88740 & -9394.90 & 3.80 & coralie \\
+
+  2451755.59840 & -9334.40 & 11.30 & coralie \\
+
+  2451973.90110 & -9383.80 & 3.60 & coralie \\
+
+  2451975.88010 & -9381.90 & 3.70 & coralie \\
+
+  2452136.66960 & -9372.70 & 3.70 & coralie \\
+
+  2452140.63730 & -9365.80 & 3.80 & coralie \\
+
+  2452142.66280 & -9380.20 & 3.70 & coralie \\
+
+  2452143.62540 & -9366.00 & 3.70 & coralie \\
+
+  2452144.64190 & -9376.80 & 3.70 & coralie \\
+
+  2452145.57110 & -9373.80 & 3.60 & coralie \\
+
+  2452150.61310 & -9362.00 & 3.60 & coralie \\
+
+  2452164.52400 & -9360.30 & 3.60 & coralie \\
+
+  2452168.53420 & -9354.10 & 3.30 & coralie \\
+
+  2452169.52230 & -9364.60 & 3.70 & coralie \\
+
+  2452171.53820 & -9355.70 & 3.90 & coralie \\
+
+  2452172.55930 & -9357.30 & 3.50 & coralie \\
+
+  2452173.53290 & -9356.00 & 3.30 & coralie \\
+
+  2452177.55040 & -9359.70 & 3.70 & coralie \\
+
+  2452178.55260 & -9354.40 & 4.20 & coralie \\
+
+  2452180.55330 & -9349.10 & 3.30 & coralie \\
+
+  2452436.70560 & -9339.00 & 3.50 & coralie \\
+
+  2452715.91580 & -9400.30 & 3.60 & coralie \\
+
+  2453137.82580 & -9356.80 & 3.50 & coralie \\
+
+  2453172.73230 & -9380.40 & 3.50 & coralie \\
+
+  2453237.73460 & -9409.30 & 5.70 & coralie \\
+
+  2453238.54480 & -9409.30 & 3.60 & coralie \\
+
+  2453239.57990 & -9413.40 & 2.19 & coralie \\
+
+  2453447.91230 & -9370.60 & 3.10 & coralie \\
+
+  2453630.52610 & -9362.70 & 3.20 & coralie \\
+
+  2453632.49220 & -9377.00 & 3.30 & coralie \\
+
+  2453633.48070 & -9363.80 & 3.40 & coralie \\
+
+  2453635.50910 & -9372.50 & 4.60 & coralie \\
+
+  2453638.61020 & -9356.80 & 3.40 & coralie \\
+
+  2453639.51000 & -9363.90 & 3.40 & coralie \\
+
+  2453641.51260 & -9355.20 & 3.60 & coralie \\
+
+  2453643.53630 & -9367.40 & 4.20 & coralie \\
+
+  2453644.51540 & -9367.00 & 3.30 & coralie \\
+
+  2453781.88960 & -9382.30 & 3.30 & coralie \\
+
+  2452906.51940 & 55.81 & 1.20 & harps0 \\
+
+  2453160.72600 & 6.91 & 0.70 & harps0 \\
+
+  2453161.72780 & 3.91 & 0.70 & harps0 \\
+
+  2453162.72600 & 1.91 & 0.70 & harps0 \\
+
+  2453163.72590 & -0.99 & 0.70 & harps0 \\
+
+  2453164.72580 & -1.49 & 0.70 & harps0 \\
+
+  2453165.68280 & 1.21 & 0.70 & harps0 \\
+
+  2453166.78200 & 4.01 & 0.70 & harps0 \\
+
+  2453167.72690 & 4.61 & 0.70 & harps0 \\
+
+  2453207.66320 & -7.49 & 1.20 & harps0 \\
+
+  2453216.79390 & -13.09 & 1.20 & harps0 \\
+
+\tablecomments{ Only the first 50 of 487 RVs are displayed in this table. \
+Use \texttt{radvel table -t rv} to save the full \LaTeX\ table as a separate file. }
+\enddata
+\end{deluxetable}
+
+% Multi-panel figure
+ 
+\begin{figure*}[!h]
+\centering 
+
+\includegraphics[height=8.0in,width=6.0in,keepaspectratio]{HD160691_radvel_rv_multipanel.pdf}
+\caption{ Best-fit 4-planet Keplerian orbital model
+  for HD160691. The maximum likelihood model is plotted while
+  the orbital parameters listed in Table \ref{tab:params} are the
+  median values of the posterior distributions.  The thin blue line is
+  the best fit 4-planet model. We add in quadrature
+  the RV jitter term(s) listed in Table \ref{tab:params} with the
+  measurement uncertainties for all RVs.  {\bf b)} Residuals to the
+  best fit 4-planet model. {\bf c)} RVs phase-folded
+  to the ephemeris of planet b. The Keplerian orbital models for all
+  other planets (if any) have been subtracted.  The small point colors
+  and symbols are the same as in panel {\bf a}.  Red circles (if
+  present) are the same velocities binned in 0.08 units of orbital
+  phase.  The phase-folded model for planet b is shown as the blue
+  line.}
+\end{figure*}
+ 
+
+% Corner plot
+ 
+\begin{figure*}[!h]
+\centering
+
+\includegraphics[height=8.0in,width=6.0in,keepaspectratio]{HD160691_radvel_corner.pdf}
+\caption{Posterior distributions for all free parameters.}
+\end{figure*} 
+
+% Corner plot for derived parameters
+ 
+\begin{figure*}[!h]
+\centering
+
+\includegraphics[height=8.0in,width=6.0in,keepaspectratio]{HD160691_radvel_corner_derived_pars.pdf}
+\caption{Posterior distributions for all derived parameters.}
+\end{figure*} 
+
+\lfoot{
+  \footnotesize{
+    Report produced by \texttt{RadVel} v1.4.11: 
+    \href{http://radvel.readthedocs.io}{http://radvel.readthedocs.io}
+  }
+}
+\end{document}

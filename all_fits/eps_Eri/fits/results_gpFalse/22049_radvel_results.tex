@@ -1,0 +1,343 @@
+\documentclass{emulateapj}
+\usepackage{graphicx,textcomp,fancyhdr,hyperref}
+\begin{document}
+\pagestyle{fancy}
+\pagenumbering{gobble}
+\chead{Summary of \texttt{RadVel} results for eps Eri (HD 22049) }
+
+% Model comparison table
+
+
+% Table of best fit parameters
+\begin{deluxetable}{lrrr}
+\tablecaption{ MCMC Posteriors }
+\tablehead{
+  \colhead{Parameter} & 
+  \colhead{Credible Interval} & 
+  \colhead{Maximum Likelihood} & 
+  \colhead{Units}
+}
+\startdata
+\sidehead{\bf{Modified MCMC Step Parameters}}
+
+  $P_{b}$ & $2697.2^{+4.8}_{-19.0}$ & $2695$ & days \\
+
+  $T\rm{conj}_{b}$ & $2446641^{+53}_{-24}$ & $2446644$ & JD \\
+
+  $T\rm{peri}_{b}$ & $2446860^{+180}_{-200}$ & $2446847$ & JD \\
+
+  $e_{b}$ & $0.09^{+0.039}_{-0.043}$ & $0.094$ &  \\
+
+  $\omega_{b}$ & $2.18^{+0.43}_{-0.5}$ & $2.14$ & radians \\
+
+  $K_{b}$ & $10.63\pm 0.52$ & $10.61$ & m s$^{-1}$ \\
+
+\hline
+\sidehead{\bf{Orbital Parameters}}
+
+  $P_{b}$ & $2697.2^{+4.8}_{-19.0}$ & $2695$ & days \\
+
+  $T\rm{conj}_{b}$ & $2446641^{+53}_{-24}$ & $2446644$ & JD \\
+
+  $T\rm{peri}_{b}$ & $2446860^{+180}_{-200}$ & $2446847$ & JD \\
+
+  $e_{b}$ & $0.09^{+0.039}_{-0.043}$ & $0.094$ &  \\
+
+  $\omega_{b}$ & $2.18^{+0.43}_{-0.5}$ & $2.14$ & radians \\
+
+  $K_{b}$ & $10.63\pm 0.52$ & $10.61$ & m s$^{-1}$ \\
+
+\hline
+\sidehead{\bf{Other Parameters}}
+
+  $\gamma_{\rm Tull}$ & $-1.1^{+1.2}_{-1.3}$ & $-1.1$ & m s$-1$ \\
+
+  $\gamma_{\rm NEID}$ & $97.49^{+0.97}_{-0.96}$ & $97.42$ & m s$-1$ \\
+
+  $\gamma_{\rm Levy}$ & $-0.71^{+0.56}_{-0.58}$ & $-0.7$ & m s$-1$ \\
+
+  $\gamma_{\rm Hamilton}$ & $7.68\pm 0.86$ & $7.72$ & m s$-1$ \\
+
+  $\gamma_{\rm HIRES-post}$ & $3.7^{+0.68}_{-0.69}$ & $3.66$ & m s$-1$ \\
+
+  $\gamma_{\rm HARPS-pre}$ & $-11.2\pm 1.6$ & $-11.3$ & m s$-1$ \\
+
+  $\gamma_{\rm HARPS-post}$ & $-4.12^{+0.77}_{-0.8}$ & $-4.21$ & m s$-1$ \\
+
+  $\gamma_{\rm EXPRES}$ & $-5.6^{+1.1}_{-1.2}$ & $-5.6$ & m s$-1$ \\
+
+  $\gamma_{\rm CES-VLC}$ & $16447.7\pm 1.9$ & $16447.8$ & m s$-1$ \\
+
+  $\gamma_{\rm CES-LC}$ & $16447.8^{+2.8}_{-2.7}$ & $16447.8$ & m s$-1$ \\
+
+  $\dot{\gamma}$ & $\equiv0.0$ & $\equiv0.0$ & m s$^{-1}$ d$^{-1}$ \\
+
+  $\ddot{\gamma}$ & $\equiv0.0$ & $\equiv0.0$ & m s$^{-1}$ d$^{-2}$ \\
+
+  $\sigma_{\rm Tull}$ & $4.9^{+1.6}_{-1.5}$ & $4.6$ & $\rm m\ s^{-1}$ \\
+
+  $\sigma_{\rm NEID}$ & $5.83^{+0.63}_{-0.53}$ & $5.65$ & $\rm m\ s^{-1}$ \\
+
+  $\sigma_{\rm Levy}$ & $7.8^{+0.5}_{-0.45}$ & $7.69$ & $\rm m\ s^{-1}$ \\
+
+  $\sigma_{\rm Hamilton}$ & $9.84^{+0.73}_{-0.66}$ & $9.71$ & $\rm m\ s^{-1}$ \\
+
+  $\sigma_{\rm HIRES-post}$ & $7.42^{+0.52}_{-0.46}$ & $7.31$ & $\rm m\ s^{-1}$ \\
+
+  $\sigma_{\rm HARPS-pre}$ & $7.7^{+1.3}_{-1.0}$ & $7.2$ & $\rm m\ s^{-1}$ \\
+
+  $\sigma_{\rm HARPS-post}$ & $4.5^{+0.44}_{-0.38}$ & $4.39$ & $\rm m\ s^{-1}$ \\
+
+  $\sigma_{\rm EXPRES}$ & $6.31^{+0.83}_{-0.69}$ & $6.06$ & $\rm m\ s^{-1}$ \\
+
+  $\sigma_{\rm CES-VLC}$ & $6.8^{+1.7}_{-1.4}$ & $6.3$ & $\rm m\ s^{-1}$ \\
+
+  $\sigma_{\rm CES-LC}$ & $10.9^{+2.7}_{-2.2}$ & $10.0$ & $\rm m\ s^{-1}$ \\
+
+\enddata
+\tablenotetext{}{ 266000 links saved}
+\tablenotetext{}{
+  Reference epoch for $\gamma$,$\dot{\gamma}$,$\ddot{\gamma}$: 2453805.957371028 
+}
+\label{tab:params}
+\end{deluxetable}
+
+% Table of derived parameters
+\begin{deluxetable}{lrrr}
+\tablecaption{ Derived Posteriors }
+\tablehead{
+  \colhead{Parameter} &
+  \colhead{Credible Interval} &
+  \colhead{Maximum Likelihood} &
+  \colhead{Units}
+}
+\startdata
+
+  $M_b\sin i$ & $0.635\pm 0.033$ & $0.645$ & M$_{\rm Jup}$ \\
+
+  $a_b$ & $3.546^{+0.031}_{-0.032}$ & $3.544$ &  AU \\
+
+\enddata
+\end{deluxetable}
+
+% Summary of priors
+\begin{deluxetable}{l}
+\tablecaption{ Summary of Priors }
+\tablehead{}
+\startdata
+
+  $e_{b}$ constrained to be $<0.99$ \\ \\
+
+  $K$ constrained to be $>0$\\ \\
+
+  Bounded prior: $0.0 < \sigma_{\rm CES-LC} < 30.0$\\ \\
+
+  Bounded prior: $0.0 < \sigma_{\rm CES-VLC} < 30.0$\\ \\
+
+  Bounded prior: $0.0 < \sigma_{\rm EXPRES} < 30.0$\\ \\
+
+  Bounded prior: $0.0 < \sigma_{\rm HARPS-post} < 30.0$\\ \\
+
+  Bounded prior: $0.0 < \sigma_{\rm HARPS-pre} < 30.0$\\ \\
+
+  Bounded prior: $0.0 < \sigma_{\rm HIRES-post} < 30.0$\\ \\
+
+  Bounded prior: $0.0 < \sigma_{\rm Hamilton} < 30.0$\\ \\
+
+  Bounded prior: $0.0 < \sigma_{\rm Levy} < 30.0$\\ \\
+
+  Bounded prior: $0.0 < \sigma_{\rm NEID} < 30.0$\\ \\
+
+  Bounded prior: $0.0 < \sigma_{\rm Tull} < 30.0$\\ \\
+
+\enddata
+\end{deluxetable}
+
+% Table of Final Convergence Criterion
+\begin{deluxetable}{lrrr}
+\tablecaption{ Final Convergence Criterion }
+\tablehead{
+  \colhead{Criterion} &
+  \colhead{Final Value}
+}
+\startdata
+
+  minAfactor & $ 91.709$ \\
+
+  maxArchange & $  0.007$ \\
+
+  maxGR & $  1.003$ \\
+
+  minTz & $11192.552$ \\
+
+\enddata
+\end{deluxetable}
+
+% Table of RV data
+\begin{deluxetable}{lrrc}
+\tablecaption{ Radial Velocities }
+\tablehead{
+  \colhead{Time} & 
+  \colhead{RV} & 
+  \colhead{RV Unc.} & 
+  \colhead{Inst.} \\
+  \colhead{(JD)} & 
+  \colhead{(m s$^{-1}$)} & 
+  \colhead{(m s$^{-1}$)} & 
+  \colhead{}
+}
+\startdata
+
+  2448929.75812 & 16445.60 & 8.27 & CES-LC \\
+
+  2448972.69739 & 16493.56 & 7.85 & CES-LC \\
+
+  2449309.77008 & 16449.21 & 8.22 & CES-LC \\
+
+  2449310.74427 & 16421.28 & 8.15 & CES-LC \\
+
+  2449358.67247 & 16436.40 & 1.72 & CES-LC \\
+
+  2449413.53995 & 16459.97 & 6.29 & CES-LC \\
+
+  2449549.92744 & 16443.60 & 5.64 & CES-LC \\
+
+  2449601.79914 & 16433.58 & 6.18 & CES-LC \\
+
+  2449683.78760 & 16451.11 & 9.54 & CES-LC \\
+
+  2449731.60677 & 16441.45 & 8.90 & CES-LC \\
+
+  2449906.94799 & 16435.85 & 12.35 & CES-LC \\
+
+  2449907.91669 & 16432.37 & 6.81 & CES-LC \\
+
+  2450086.71522 & 16440.75 & 10.56 & CES-LC \\
+
+  2450145.52985 & 16439.94 & 6.57 & CES-LC \\
+
+  2450304.89117 & 16433.75 & 10.83 & CES-LC \\
+
+  2450313.90846 & 16434.95 & 11.51 & CES-LC \\
+
+  2450323.91686 & 16444.15 & 8.83 & CES-LC \\
+
+  2450330.91542 & 16436.35 & 11.93 & CES-LC \\
+
+  2450357.90177 & 16423.45 & 10.04 & CES-LC \\
+
+  2450359.88138 & 16440.25 & 7.98 & CES-LC \\
+
+  2450385.88836 & 16481.55 & 12.14 & CES-LC \\
+
+  2450417.78470 & 16458.21 & 6.18 & CES-LC \\
+
+  2450478.63095 & 16442.44 & 6.69 & CES-LC \\
+
+  2450524.51767 & 16440.16 & 6.91 & CES-LC \\
+
+  2450648.92822 & 16450.85 & 8.59 & CES-LC \\
+
+  2450704.87989 & 16446.53 & 8.29 & CES-LC \\
+
+  2450752.79579 & 16449.74 & 4.52 & CES-LC \\
+
+  2450819.66829 & 16440.02 & 5.27 & CES-LC \\
+
+  2451504.63486 & 8.11 & 4.02 & CES-VLC \\
+
+  2451542.75834 & 18.81 & 4.07 & CES-VLC \\
+
+  2451597.55064 & 13.92 & 3.79 & CES-VLC \\
+
+  2451777.93404 & -4.30 & 5.56 & CES-VLC \\
+
+  2451832.81076 & -2.69 & 4.75 & CES-VLC \\
+
+  2451833.84052 & -1.04 & 4.61 & CES-VLC \\
+
+  2451834.78831 & 8.54 & 5.52 & CES-VLC \\
+
+  2451839.80493 & 9.26 & 4.10 & CES-VLC \\
+
+  2451949.56046 & -4.62 & 5.22 & CES-VLC \\
+
+  2451950.59698 & -4.83 & 5.80 & CES-VLC \\
+
+  2452159.91694 & -6.32 & 6.11 & CES-VLC \\
+
+  2452160.80251 & -9.00 & 6.12 & CES-VLC \\
+
+  2452259.73354 & 4.00 & 5.32 & CES-VLC \\
+
+  2452364.47688 & -1.54 & 5.03 & CES-VLC \\
+
+  2452535.89945 & -22.49 & 5.79 & CES-VLC \\
+
+  2452651.59803 & -2.83 & 4.53 & CES-VLC \\
+
+  2452658.64757 & 1.71 & 3.51 & CES-VLC \\
+
+  2452861.92855 & -17.18 & 4.41 & CES-VLC \\
+
+  2452921.80040 & 2.07 & 4.82 & CES-VLC \\
+
+  2453042.60676 & 6.57 & 4.27 & CES-VLC \\
+
+  2453260.84237 & -7.34 & 6.07 & CES-VLC \\
+
+  2453309.79165 & -4.72 & 5.04 & CES-VLC \\
+
+\tablecomments{ Only the first 50 of 749 RVs are displayed in this table. \
+Use \texttt{radvel table -t rv} to save the full \LaTeX\ table as a separate file. }
+\enddata
+\end{deluxetable}
+
+% Multi-panel figure
+ 
+\begin{figure*}[!h]
+\centering 
+
+\includegraphics[height=8.0in,width=6.0in,keepaspectratio]{22049_radvel_rv_multipanel.pdf}
+\caption{ Best-fit 1-planet Keplerian orbital model
+  for eps Eri (HD 22049). The maximum likelihood model is plotted while
+  the orbital parameters listed in Table \ref{tab:params} are the
+  median values of the posterior distributions.  The thin blue line is
+  the best fit 1-planet model. We add in quadrature
+  the RV jitter term(s) listed in Table \ref{tab:params} with the
+  measurement uncertainties for all RVs.  {\bf b)} Residuals to the
+  best fit 1-planet model. {\bf c)} RVs phase-folded
+  to the ephemeris of planet b. The Keplerian orbital models for all
+  other planets (if any) have been subtracted.  The small point colors
+  and symbols are the same as in panel {\bf a}.  Red circles (if
+  present) are the same velocities binned in 0.08 units of orbital
+  phase.  The phase-folded model for planet b is shown as the blue
+  line.}
+\end{figure*}
+ 
+
+% Corner plot
+ 
+\begin{figure*}[!h]
+\centering
+
+\includegraphics[height=8.0in,width=6.0in,keepaspectratio]{22049_radvel_corner.pdf}
+\caption{Posterior distributions for all free parameters.}
+\end{figure*} 
+
+% Corner plot for derived parameters
+ 
+\begin{figure*}[!h]
+\centering
+
+\includegraphics[height=8.0in,width=6.0in,keepaspectratio]{22049_radvel_corner_derived_pars.pdf}
+\caption{Posterior distributions for all derived parameters.}
+\end{figure*} 
+
+\lfoot{
+  \footnotesize{
+    Report produced by \texttt{RadVel} v1.4.11: 
+    \href{http://radvel.readthedocs.io}{http://radvel.readthedocs.io}
+  }
+}
+\end{document}

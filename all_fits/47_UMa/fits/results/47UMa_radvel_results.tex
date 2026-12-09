@@ -1,0 +1,377 @@
+\documentclass{emulateapj}
+\usepackage{graphicx,textcomp,fancyhdr,hyperref}
+\begin{document}
+\pagestyle{fancy}
+\pagenumbering{gobble}
+\chead{Summary of \texttt{RadVel} results for 47UMa }
+
+% Model comparison table
+
+
+% Table of best fit parameters
+\begin{deluxetable}{lrrr}
+\tablecaption{ MCMC Posteriors }
+\tablehead{
+  \colhead{Parameter} & 
+  \colhead{Credible Interval} & 
+  \colhead{Maximum Likelihood} & 
+  \colhead{Units}
+}
+\startdata
+\sidehead{\bf{Modified MCMC Step Parameters}}
+
+  $P_{b}$ & $1075.82^{+1.1}_{-0.83}$ & $1075.72$ & days \\
+
+  $T\rm{conj}_{b}$ & $2458713.1^{+5.3}_{-5.0}$ & $2458712.3$ & JD \\
+
+  $T\rm{peri}_{b}$ & $2458381^{+46}_{-45}$ & $2458381$ & JD \\
+
+  $e_{b}$ & $0.0303^{+0.0076}_{-0.0075}$ & $0.0294$ &  \\
+
+  $\omega_{b}$ & $-0.42\pm 0.26$ & $-0.42$ & radians \\
+
+  $K_{b}$ & $47.4^{+0.61}_{-0.54}$ & $47.37$ & m s$^{-1}$ \\
+
+  $P_{c}$ & $2291^{+16}_{-15}$ & $2290$ & days \\
+
+  $T\rm{conj}_{c}$ & $2457917^{+41}_{-38}$ & $2457908$ & JD \\
+
+  $T\rm{peri}_{c}$ & $2457903^{+120}_{-99}$ & $2457888$ & JD \\
+
+  $e_{c}$ & $0.237^{+0.063}_{-0.091}$ & $0.251$ &  \\
+
+  $\omega_{c}$ & $1.49^{+0.31}_{-0.32}$ & $1.48$ & radians \\
+
+  $K_{c}$ & $7.63\pm 0.45$ & $7.6$ & m s$^{-1}$ \\
+
+  $P_{d}$ & $24258^{+12000}_{-6900}$ & $18885$ & days \\
+
+  $T\rm{conj}_{d}$ & $2451868^{+130}_{-140}$ & $2451855$ & JD \\
+
+  $T\rm{peri}_{d}$ & $2451832^{+310}_{-470}$ & $2451570$ & JD \\
+
+  $e_{d}$ & $0.51^{+0.12}_{-0.14}$ & $0.42$ &  \\
+
+  $\omega_{d}$ & $1.53^{+0.25}_{-0.34}$ & $1.32$ & radians \\
+
+  $K_{d}$ & $11.86^{+1.0}_{-0.83}$ & $11.9$ & m s$^{-1}$ \\
+
+\hline
+\sidehead{\bf{Orbital Parameters}}
+
+  $P_{b}$ & $1075.82^{+1.1}_{-0.83}$ & $1075.72$ & days \\
+
+  $T\rm{conj}_{b}$ & $2458713.1^{+5.3}_{-5.0}$ & $2458712.3$ & JD \\
+
+  $T\rm{peri}_{b}$ & $2458381^{+46}_{-45}$ & $2458381$ & JD \\
+
+  $e_{b}$ & $0.0303^{+0.0076}_{-0.0075}$ & $0.0294$ &  \\
+
+  $\omega_{b}$ & $-0.42\pm 0.26$ & $-0.42$ & radians \\
+
+  $K_{b}$ & $47.4^{+0.61}_{-0.54}$ & $47.37$ & m s$^{-1}$ \\
+
+  $P_{c}$ & $2291^{+16}_{-15}$ & $2290$ & days \\
+
+  $T\rm{conj}_{c}$ & $2457917^{+41}_{-38}$ & $2457908$ & JD \\
+
+  $T\rm{peri}_{c}$ & $2457903^{+120}_{-99}$ & $2457888$ & JD \\
+
+  $e_{c}$ & $0.237^{+0.063}_{-0.091}$ & $0.251$ &  \\
+
+  $\omega_{c}$ & $1.49^{+0.31}_{-0.32}$ & $1.48$ & radians \\
+
+  $K_{c}$ & $7.63\pm 0.45$ & $7.6$ & m s$^{-1}$ \\
+
+  $P_{d}$ & $24258^{+12000}_{-6900}$ & $18885$ & days \\
+
+  $T\rm{conj}_{d}$ & $2451868^{+130}_{-140}$ & $2451855$ & JD \\
+
+  $T\rm{peri}_{d}$ & $2451832^{+310}_{-470}$ & $2451570$ & JD \\
+
+  $e_{d}$ & $0.51^{+0.12}_{-0.14}$ & $0.42$ &  \\
+
+  $\omega_{d}$ & $1.53^{+0.25}_{-0.34}$ & $1.32$ & radians \\
+
+  $K_{d}$ & $11.86^{+1.0}_{-0.83}$ & $11.9$ & m s$^{-1}$ \\
+
+\hline
+\sidehead{\bf{Other Parameters}}
+
+  $\gamma_{\rm Hamilton}$ & $-0.4^{+1.9}_{-1.7}$ & $-1.4$ & m s$-1$ \\
+
+  $\gamma_{\rm HRS}$ & $28.7^{+2.2}_{-1.9}$ & $27.8$ & m s$-1$ \\
+
+  $\gamma_{\rm HJS}$ & $13.5^{+2.3}_{-2.0}$ & $12$ & m s$-1$ \\
+
+  $\gamma_{\rm HIRES-post}$ & $8.9^{+1.7}_{-1.3}$ & $8.4$ & m s$-1$ \\
+
+  $\gamma_{\rm ELODIE}$ & $11214.7^{+2.9}_{-2.6}$ & $11213.5$ & m s$-1$ \\
+
+  $\gamma_{\rm APF}$ & $26.3^{+1.7}_{-1.4}$ & $25.7$ & m s$-1$ \\
+
+  $\dot{\gamma}$ & $\equiv0.0$ & $\equiv0.0$ & m s$^{-1}$ d$^{-1}$ \\
+
+  $\ddot{\gamma}$ & $\equiv0.0$ & $\equiv0.0$ & m s$^{-1}$ d$^{-2}$ \\
+
+  $\sigma_{\rm Hamilton}$ & $5.21^{+0.45}_{-0.42}$ & $5.1$ & $\rm m\ s^{-1}$ \\
+
+  $\sigma_{\rm HRS}$ & $5.34^{+0.75}_{-0.7}$ & $5.16$ & $\rm m\ s^{-1}$ \\
+
+  $\sigma_{\rm HJS}$ & $5.1\pm 1.4$ & $4.7$ & $\rm m\ s^{-1}$ \\
+
+  $\sigma_{\rm HIRES-post}$ & $2.86^{+0.37}_{-0.32}$ & $2.63$ & $\rm m\ s^{-1}$ \\
+
+  $\sigma_{\rm ELODIE}$ & $9.5^{+2.0}_{-1.8}$ & $9.1$ & $\rm m\ s^{-1}$ \\
+
+  $\sigma_{\rm APF}$ & $3.44^{+0.31}_{-0.29}$ & $3.36$ & $\rm m\ s^{-1}$ \\
+
+\enddata
+\tablenotetext{}{ 165456 links saved}
+\tablenotetext{}{
+  Reference epoch for $\gamma$,$\dot{\gamma}$,$\ddot{\gamma}$: 2452938.3159459997 
+}
+\label{tab:params}
+\end{deluxetable}
+
+% Table of derived parameters
+\begin{deluxetable}{lrrr}
+\tablecaption{ Derived Posteriors }
+\tablehead{
+  \colhead{Parameter} &
+  \colhead{Credible Interval} &
+  \colhead{Maximum Likelihood} &
+  \colhead{Units}
+}
+\startdata
+
+  $a_b$ & $2.06\pm 0.032$ & $2.069$ &  AU \\
+
+  $M_b\sin i$ & $2.4\pm 0.08$ & $2.41$ & M$_{\rm Jup}$ \\
+
+  $a_c$ & $3.408^{+0.055}_{-0.056}$ & $3.421$ &  AU \\
+
+  $M_c\sin i$ & $0.482^{+0.031}_{-0.03}$ & $0.505$ & M$_{\rm Jup}$ \\
+
+  $a_d$ & $16.4^{+5.1}_{-3.3}$ & $16.7$ &  AU \\
+
+  $M_d\sin i$ & $1.45^{+0.19}_{-0.15}$ & $1.49$ & M$_{\rm Jup}$ \\
+
+\enddata
+\end{deluxetable}
+
+% Summary of priors
+\begin{deluxetable}{l}
+\tablecaption{ Summary of Priors }
+\tablehead{}
+\startdata
+
+  $e_{b}$ constrained to be $<0.99$ \\\\
+$e_{c}$ constrained to be $<0.99$ \\\\
+$e_{d}$ constrained to be $<0.99$ \\ \\
+
+  $K$ constrained to be $>0$\\ \\
+
+  Bounded prior: $0.0 < \sigma_{\rm ELODIE} < 200.0$\\ \\
+
+  Bounded prior: $0.0 < \sigma_{\rm HJS} < 200.0$\\ \\
+
+  Bounded prior: $0.0 < \sigma_{\rm HRS} < 200.0$\\ \\
+
+  Bounded prior: $0.0 < \sigma_{\rm Hamilton} < 200.0$\\ \\
+
+  Bounded prior: $0.0 < \sigma_{\rm HIRES-post} < 200.0$\\ \\
+
+  Bounded prior: $0.0 < \sigma_{\rm APF} < 200.0$\\ \\
+
+\enddata
+\end{deluxetable}
+
+% Table of Final Convergence Criterion
+\begin{deluxetable}{lrrr}
+\tablecaption{ Final Convergence Criterion }
+\tablehead{
+  \colhead{Criterion} &
+  \colhead{Final Value}
+}
+\startdata
+
+  minAfactor & $ 56.034$ \\
+
+  maxArchange & $  0.005$ \\
+
+  maxGR & $  1.004$ \\
+
+  minTz & $6870.279$ \\
+
+\enddata
+\end{deluxetable}
+
+% Table of RV data
+\begin{deluxetable}{lrrc}
+\tablecaption{ Radial Velocities }
+\tablehead{
+  \colhead{Time} & 
+  \colhead{RV} & 
+  \colhead{RV Unc.} & 
+  \colhead{Inst.} \\
+  \colhead{(JD)} & 
+  \colhead{(m s$^{-1}$)} & 
+  \colhead{(m s$^{-1}$)} & 
+  \colhead{}
+}
+\startdata
+
+  2450150.54930 & 11203.00 & 7.00 & ELODIE \\
+
+  2450207.36480 & 11175.00 & 7.00 & ELODIE \\
+
+  2450477.60020 & 11164.00 & 7.00 & ELODIE \\
+
+  2450532.42920 & 11190.00 & 2.86 & ELODIE \\
+
+  2450557.42350 & 11196.00 & 7.00 & ELODIE \\
+
+  2450582.35570 & 11202.00 & 8.00 & ELODIE \\
+
+  2450767.70480 & 11277.00 & 7.00 & ELODIE \\
+
+  2450821.62420 & 11273.00 & 7.00 & ELODIE \\
+
+  2450826.64855 & 11275.50 & 4.95 & ELODIE \\
+
+  2450884.45730 & 11266.00 & 7.00 & ELODIE \\
+
+  2450911.45005 & 11272.00 & 4.95 & ELODIE \\
+
+  2450938.35257 & 11283.30 & 5.98 & ELODIE \\
+
+  2450970.34600 & 11274.00 & 7.00 & ELODIE \\
+
+  2451174.67280 & 11224.00 & 8.00 & ELODIE \\
+
+  2451234.48570 & 11215.00 & 7.00 & ELODIE \\
+
+  2451266.41640 & 11187.00 & 8.00 & ELODIE \\
+
+  2451324.36630 & 11185.00 & 7.00 & ELODIE \\
+
+  2451508.69870 & 11176.00 & 7.00 & ELODIE \\
+
+  2451542.63850 & 11177.00 & 7.00 & ELODIE \\
+
+  2451587.56440 & 11190.00 & 7.00 & ELODIE \\
+
+  2451621.44180 & 11180.00 & 7.00 & ELODIE \\
+
+  2451655.40280 & 11190.00 & 7.00 & ELODIE \\
+
+  2451690.39780 & 11194.00 & 7.00 & ELODIE \\
+
+  2451883.70670 & 11270.00 & 7.00 & ELODIE \\
+
+  2451909.67710 & 11268.00 & 8.00 & ELODIE \\
+
+  2451950.64790 & 11270.00 & 7.00 & ELODIE \\
+
+  2452038.42140 & 11264.00 & 8.00 & ELODIE \\
+
+  2452078.35650 & 11254.00 & 7.00 & ELODIE \\
+
+  2452249.68300 & 11231.00 & 9.00 & ELODIE \\
+
+  2452355.50930 & 11191.00 & 8.00 & ELODIE \\
+
+  2452356.49970 & 11191.00 & 8.00 & ELODIE \\
+
+  2452614.71200 & 11164.00 & 9.00 & ELODIE \\
+
+  2452678.57390 & 11181.00 & 7.00 & ELODIE \\
+
+  2452718.52150 & 11189.00 & 7.00 & ELODIE \\
+
+  2452747.40110 & 11188.00 & 7.00 & ELODIE \\
+
+  2452751.40080 & 11192.00 & 7.00 & ELODIE \\
+
+  2451010.62898 & 40.50 & 6.20 & HJS \\
+
+  2451212.97474 & -10.00 & 4.50 & HJS \\
+
+  2451240.81250 & -13.40 & 4.60 & HJS \\
+
+  2451274.78993 & -20.50 & 4.60 & HJS \\
+
+  2451326.70558 & -36.20 & 4.90 & HJS \\
+
+  2451504.95996 & -51.40 & 5.00 & HJS \\
+
+  2451530.01978 & -38.70 & 5.10 & HJS \\
+
+  2451555.94972 & -27.20 & 4.80 & HJS \\
+
+  2451655.74023 & -12.40 & 4.70 & HJS \\
+
+  2451686.75156 & -20.50 & 6.00 & HJS \\
+
+  2451750.60418 & 1.40 & 5.10 & HJS \\
+
+  2451861.01895 & 42.00 & 4.90 & HJS \\
+
+  2451917.93086 & 36.50 & 4.60 & HJS \\
+
+  2451987.85527 & 42.00 & 6.20 & HJS \\
+
+\tablecomments{ Only the first 50 of 579 RVs are displayed in this table. \
+Use \texttt{radvel table -t rv} to save the full \LaTeX\ table as a separate file. }
+\enddata
+\end{deluxetable}
+
+% Multi-panel figure
+ 
+\begin{figure*}[!h]
+\centering 
+
+\includegraphics[height=8.0in,width=6.0in,keepaspectratio]{47UMa_radvel_rv_multipanel.pdf}
+\caption{ Best-fit 3-planet Keplerian orbital model
+  for 47UMa. The maximum likelihood model is plotted while
+  the orbital parameters listed in Table \ref{tab:params} are the
+  median values of the posterior distributions.  The thin blue line is
+  the best fit 3-planet model. We add in quadrature
+  the RV jitter term(s) listed in Table \ref{tab:params} with the
+  measurement uncertainties for all RVs.  {\bf b)} Residuals to the
+  best fit 3-planet model. {\bf c)} RVs phase-folded
+  to the ephemeris of planet b. The Keplerian orbital models for all
+  other planets (if any) have been subtracted.  The small point colors
+  and symbols are the same as in panel {\bf a}.  Red circles (if
+  present) are the same velocities binned in 0.08 units of orbital
+  phase.  The phase-folded model for planet b is shown as the blue
+  line.}
+\end{figure*}
+ 
+
+% Corner plot
+ 
+\begin{figure*}[!h]
+\centering
+
+\includegraphics[height=8.0in,width=6.0in,keepaspectratio]{47UMa_radvel_corner.pdf}
+\caption{Posterior distributions for all free parameters.}
+\end{figure*} 
+
+% Corner plot for derived parameters
+ 
+\begin{figure*}[!h]
+\centering
+
+\includegraphics[height=8.0in,width=6.0in,keepaspectratio]{47UMa_radvel_corner_derived_pars.pdf}
+\caption{Posterior distributions for all derived parameters.}
+\end{figure*} 
+
+\lfoot{
+  \footnotesize{
+    Report produced by \texttt{RadVel} v1.4.11: 
+    \href{http://radvel.readthedocs.io}{http://radvel.readthedocs.io}
+  }
+}
+\end{document}

@@ -1,0 +1,389 @@
+\documentclass{emulateapj}
+\usepackage{graphicx,textcomp,fancyhdr,hyperref}
+\begin{document}
+\pagestyle{fancy}
+\pagenumbering{gobble}
+\chead{Summary of \texttt{RadVel} results for ups And (HD 9826) }
+
+% Model comparison table
+
+
+% Table of best fit parameters
+\begin{deluxetable}{lrrr}
+\tablecaption{ MCMC Posteriors }
+\tablehead{
+  \colhead{Parameter} & 
+  \colhead{Credible Interval} & 
+  \colhead{Maximum Likelihood} & 
+  \colhead{Units}
+}
+\startdata
+\sidehead{\bf{Modified MCMC Step Parameters}}
+
+  $P_{b}$ & $4.61712\pm 1e-05$ & $4.61712$ & days \\
+
+  $T\rm{conj}_{b}$ & $2450006.945\pm 0.016$ & $2450006.944$ & JD \\
+
+  $T\rm{peri}_{b}$ & $2450007.18^{+0.34}_{-0.33}$ & $2450007.18$ & JD \\
+
+  $e_{b}$ & $0.0185^{+0.0085}_{-0.0088}$ & $0.0203$ &  \\
+
+  $\omega_{b}$ & $1.92^{+0.47}_{-0.44}$ & $1.9$ & radians \\
+
+  $K_{b}$ & $69.93\pm 0.53$ & $69.94$ & m s$^{-1}$ \\
+
+  $P_{c}$ & $241.216^{+0.037}_{-0.036}$ & $241.223$ & days \\
+
+  $T\rm{conj}_{c}$ & $2450068.9^{+1.5}_{-1.6}$ & $2450068.5$ & JD \\
+
+  $T\rm{peri}_{c}$ & $2450154.5\pm 1.6$ & $2450154.5$ & JD \\
+
+  $e_{c}$ & $0.2634^{+0.0099}_{-0.01}$ & $0.26$ &  \\
+
+  $\omega_{c}$ & $-2.144^{+0.043}_{-0.044}$ & $-2.139$ & radians \\
+
+  $K_{c}$ & $55.17^{+0.65}_{-0.64}$ & $55.28$ & m s$^{-1}$ \\
+
+  $P_{d}$ & $1280.97^{+0.76}_{-0.74}$ & $1281.11$ & days \\
+
+  $T\rm{conj}_{d}$ & $2450814.8^{+7.5}_{-7.6}$ & $2450810$ & JD \\
+
+  $T\rm{peri}_{d}$ & $2451339.7^{+5.9}_{-6.1}$ & $2451342.2$ & JD \\
+
+  $e_{d}$ & $0.3141^{+0.0087}_{-0.0089}$ & $0.3115$ &  \\
+
+  $\omega_{d}$ & $-1.887\pm 0.033$ & $-1.867$ & radians \\
+
+  $K_{d}$ & $66.1^{+0.65}_{-0.67}$ & $66.07$ & m s$^{-1}$ \\
+
+\hline
+\sidehead{\bf{Orbital Parameters}}
+
+  $P_{b}$ & $4.61712\pm 1e-05$ & $4.61712$ & days \\
+
+  $T\rm{conj}_{b}$ & $2450006.945\pm 0.016$ & $2450006.944$ & JD \\
+
+  $T\rm{peri}_{b}$ & $2450007.18^{+0.34}_{-0.33}$ & $2450007.18$ & JD \\
+
+  $e_{b}$ & $0.0185^{+0.0085}_{-0.0088}$ & $0.0203$ &  \\
+
+  $\omega_{b}$ & $1.92^{+0.47}_{-0.44}$ & $1.9$ & radians \\
+
+  $K_{b}$ & $69.93\pm 0.53$ & $69.94$ & m s$^{-1}$ \\
+
+  $P_{c}$ & $241.216^{+0.037}_{-0.036}$ & $241.223$ & days \\
+
+  $T\rm{conj}_{c}$ & $2450068.9^{+1.5}_{-1.6}$ & $2450068.5$ & JD \\
+
+  $T\rm{peri}_{c}$ & $2450154.5\pm 1.6$ & $2450154.5$ & JD \\
+
+  $e_{c}$ & $0.2634^{+0.0099}_{-0.01}$ & $0.26$ &  \\
+
+  $\omega_{c}$ & $-2.144^{+0.043}_{-0.044}$ & $-2.139$ & radians \\
+
+  $K_{c}$ & $55.17^{+0.65}_{-0.64}$ & $55.28$ & m s$^{-1}$ \\
+
+  $P_{d}$ & $1280.97^{+0.76}_{-0.74}$ & $1281.11$ & days \\
+
+  $T\rm{conj}_{d}$ & $2450814.8^{+7.5}_{-7.6}$ & $2450810$ & JD \\
+
+  $T\rm{peri}_{d}$ & $2451339.7^{+5.9}_{-6.1}$ & $2451342.2$ & JD \\
+
+  $e_{d}$ & $0.3141^{+0.0087}_{-0.0089}$ & $0.3115$ &  \\
+
+  $\omega_{d}$ & $-1.887\pm 0.033$ & $-1.867$ & radians \\
+
+  $K_{d}$ & $66.1^{+0.65}_{-0.67}$ & $66.07$ & m s$^{-1}$ \\
+
+\hline
+\sidehead{\bf{Other Parameters}}
+
+  $\gamma_{\rm SOPHIE}$ & $-28636.1\pm 2.3$ & $-28636.1$ & m s$-1$ \\
+
+  $\gamma_{\rm Levy}$ & $-13.83\pm 0.72$ & $-13.88$ & m s$-1$ \\
+
+  $\gamma_{\rm Hamilton}$ & $5.88^{+0.91}_{-0.89}$ & $5.88$ & m s$-1$ \\
+
+  $\gamma_{\rm HRS}$ & $126\pm 1$ & $126$ & m s$-1$ \\
+
+  $\gamma_{\rm HJS}$ & $-16.9^{+2.2}_{-2.1}$ & $-16.8$ & m s$-1$ \\
+
+  $\gamma_{\rm HIRES-pre}$ & $8.57^{+0.97}_{-0.96}$ & $8.5$ & m s$-1$ \\
+
+  $\gamma_{\rm ELODIE}$ & $-28659.0\pm 2.6$ & $-28658.9$ & m s$-1$ \\
+
+  $\gamma_{\rm AFOE}$ & $9.7^{+3.3}_{-3.2}$ & $9.6$ & m s$-1$ \\
+
+  $\dot{\gamma}$ & $\equiv0.0$ & $\equiv0.0$ & m s$^{-1}$ d$^{-1}$ \\
+
+  $\ddot{\gamma}$ & $\equiv0.0$ & $\equiv0.0$ & m s$^{-1}$ d$^{-2}$ \\
+
+  $\sigma_{\rm SOPHIE}$ & $16.7^{+1.8}_{-1.6}$ & $16.3$ & $\rm m\ s^{-1}$ \\
+
+  $\sigma_{\rm Levy}$ & $9.07^{+0.55}_{-0.51}$ & $8.88$ & $\rm m\ s^{-1}$ \\
+
+  $\sigma_{\rm Hamilton}$ & $12.84^{+0.73}_{-0.7}$ & $12.58$ & $\rm m\ s^{-1}$ \\
+
+  $\sigma_{\rm HRS}$ & $4.2^{+1.0}_{-1.1}$ & $4.1$ & $\rm m\ s^{-1}$ \\
+
+  $\sigma_{\rm HJS}$ & $8.7^{+2.5}_{-2.4}$ & $8.0$ & $\rm m\ s^{-1}$ \\
+
+  $\sigma_{\rm HIRES-pre}$ & $5.7^{+0.85}_{-0.71}$ & $5.38$ & $\rm m\ s^{-1}$ \\
+
+  $\sigma_{\rm ELODIE}$ & $18.0^{+2.2}_{-1.9}$ & $17.4$ & $\rm m\ s^{-1}$ \\
+
+  $\sigma_{\rm AFOE}$ & $19.2^{+2.9}_{-2.6}$ & $18.6$ & $\rm m\ s^{-1}$ \\
+
+\enddata
+\tablenotetext{}{ 223200 links saved}
+\tablenotetext{}{
+  Reference epoch for $\gamma$,$\dot{\gamma}$,$\ddot{\gamma}$: 2452963.3107705005 
+}
+\label{tab:params}
+\end{deluxetable}
+
+% Table of derived parameters
+\begin{deluxetable}{lrrr}
+\tablecaption{ Derived Posteriors }
+\tablehead{
+  \colhead{Parameter} &
+  \colhead{Credible Interval} &
+  \colhead{Maximum Likelihood} &
+  \colhead{Units}
+}
+\startdata
+
+  $M_b\sin i$ & $0.68\pm 0.015$ & $0.684$ & M$_{\rm Jup}$ \\
+
+  $a_b$ & $0.05908^{+0.00061}_{-0.00062}$ & $0.05869$ &  AU \\
+
+  $M_c\sin i$ & $1.937\pm 0.046$ & $1.895$ & M$_{\rm Jup}$ \\
+
+  $a_c$ & $0.826^{+0.0085}_{-0.0087}$ & $0.8204$ &  AU \\
+
+  $M_d\sin i$ & $3.976\pm 0.092$ & $3.928$ & M$_{\rm Jup}$ \\
+
+  $a_d$ & $2.516\pm 0.026$ & $2.499$ &  AU \\
+
+\enddata
+\end{deluxetable}
+
+% Summary of priors
+\begin{deluxetable}{l}
+\tablecaption{ Summary of Priors }
+\tablehead{}
+\startdata
+
+  $e_{b}$ constrained to be $<0.99$ \\\\
+$e_{c}$ constrained to be $<0.99$ \\\\
+$e_{d}$ constrained to be $<0.99$ \\ \\
+
+  $K$ constrained to be $>0$\\ \\
+
+  Bounded prior: $0.0 < \sigma_{\rm AFOE} < 30.0$\\ \\
+
+  Bounded prior: $0.0 < \sigma_{\rm ELODIE} < 30.0$\\ \\
+
+  Bounded prior: $0.0 < \sigma_{\rm HIRES-pre} < 30.0$\\ \\
+
+  Bounded prior: $0.0 < \sigma_{\rm HJS} < 30.0$\\ \\
+
+  Bounded prior: $0.0 < \sigma_{\rm HRS} < 30.0$\\ \\
+
+  Bounded prior: $0.0 < \sigma_{\rm Hamilton} < 30.0$\\ \\
+
+  Bounded prior: $0.0 < \sigma_{\rm Levy} < 30.0$\\ \\
+
+  Bounded prior: $0.0 < \sigma_{\rm SOPHIE} < 30.0$\\ \\
+
+\enddata
+\end{deluxetable}
+
+% Table of Final Convergence Criterion
+\begin{deluxetable}{lrrr}
+\tablecaption{ Final Convergence Criterion }
+\tablehead{
+  \colhead{Criterion} &
+  \colhead{Final Value}
+}
+\startdata
+
+  minAfactor & $ 81.284$ \\
+
+  maxArchange & $  0.005$ \\
+
+  maxGR & $  1.004$ \\
+
+  minTz & $7787.231$ \\
+
+\enddata
+\end{deluxetable}
+
+% Table of RV data
+\begin{deluxetable}{lrrc}
+\tablecaption{ Radial Velocities }
+\tablehead{
+  \colhead{Time} & 
+  \colhead{RV} & 
+  \colhead{RV Unc.} & 
+  \colhead{Inst.} \\
+  \colhead{(JD)} & 
+  \colhead{(m s$^{-1}$)} & 
+  \colhead{(m s$^{-1}$)} & 
+  \colhead{}
+}
+\startdata
+
+  2449617.92100 & -7.36 & 7.68 & AFOE \\
+
+  2449620.82800 & -138.01 & 11.40 & AFOE \\
+
+  2449621.87500 & -49.31 & 12.83 & AFOE \\
+
+  2449671.67400 & -108.00 & 19.12 & AFOE \\
+
+  2449909.99000 & -129.87 & 14.57 & AFOE \\
+
+  2449972.94600 & 5.33 & 10.05 & AFOE \\
+
+  2449994.95600 & -76.46 & 9.76 & AFOE \\
+
+  2449997.98800 & -89.85 & 10.42 & AFOE \\
+
+  2450053.69700 & -83.41 & 11.56 & AFOE \\
+
+  2450054.76400 & -89.32 & 9.82 & AFOE \\
+
+  2450055.68500 & -17.12 & 13.08 & AFOE \\
+
+  2450056.75400 & 4.31 & 15.58 & AFOE \\
+
+  2450057.68500 & -12.20 & 17.96 & AFOE \\
+
+  2450291.93300 & 165.16 & 12.38 & AFOE \\
+
+  2450294.95200 & 16.87 & 11.96 & AFOE \\
+
+  2450413.79300 & 25.42 & 11.78 & AFOE \\
+
+  2450418.64500 & 22.23 & 9.52 & AFOE \\
+
+  2450419.64100 & 19.14 & 12.09 & AFOE \\
+
+  2450420.68500 & 114.07 & 10.66 & AFOE \\
+
+  2450465.59700 & 35.39 & 10.35 & AFOE \\
+
+  2450468.60600 & 112.51 & 5.46 & AFOE \\
+
+  2450470.65800 & 76.66 & 9.03 & AFOE \\
+
+  2450647.96800 & 95.36 & 8.47 & AFOE \\
+
+  2450708.99100 & 41.79 & 6.55 & AFOE \\
+
+  2450711.01100 & 80.46 & 8.21 & AFOE \\
+
+  2450711.83800 & 134.52 & 8.69 & AFOE \\
+
+  2450732.83700 & -12.21 & 15.49 & AFOE \\
+
+  2450734.86200 & 114.47 & 13.01 & AFOE \\
+
+  2450735.92800 & 97.05 & 15.76 & AFOE \\
+
+  2450738.69500 & 60.57 & 9.99 & AFOE \\
+
+  2450760.79500 & -28.08 & 9.08 & AFOE \\
+
+  2450761.83800 & 64.52 & 10.65 & AFOE \\
+
+  2450767.76200 & 124.40 & 19.89 & AFOE \\
+
+  2450769.81700 & -15.92 & 21.72 & AFOE \\
+
+  2450831.64500 & 8.29 & 9.49 & AFOE \\
+
+  2450850.58000 & 58.61 & 13.07 & AFOE \\
+
+  2451061.88800 & -70.25 & 12.66 & AFOE \\
+
+  2451063.92100 & -43.32 & 16.75 & AFOE \\
+
+  2451065.96700 & -97.18 & 14.72 & AFOE \\
+
+  2451093.93600 & -141.33 & 15.73 & AFOE \\
+
+  2451095.83800 & -39.77 & 22.90 & AFOE \\
+
+  2451097.84800 & -176.76 & 15.38 & AFOE \\
+
+  2451099.86800 & -25.74 & 15.25 & AFOE \\
+
+  2451125.81200 & -135.65 & 14.93 & AFOE \\
+
+  2451126.71400 & -60.96 & 17.08 & AFOE \\
+
+  2451127.77600 & 8.97 & 15.47 & AFOE \\
+
+  2451155.64400 & 61.05 & 12.44 & AFOE \\
+
+  2451156.72500 & -37.24 & 14.58 & AFOE \\
+
+  2451180.64100 & -96.65 & 25.42 & AFOE \\
+
+  2451181.58700 & -46.62 & 10.19 & AFOE \\
+
+\tablecomments{ Only the first 50 of 850 RVs are displayed in this table. \
+Use \texttt{radvel table -t rv} to save the full \LaTeX\ table as a separate file. }
+\enddata
+\end{deluxetable}
+
+% Multi-panel figure
+ 
+\begin{figure*}[!h]
+\centering 
+
+\includegraphics[height=8.0in,width=6.0in,keepaspectratio]{9826_radvel_rv_multipanel.pdf}
+\caption{ Best-fit 3-planet Keplerian orbital model
+  for ups And (HD 9826). The maximum likelihood model is plotted while
+  the orbital parameters listed in Table \ref{tab:params} are the
+  median values of the posterior distributions.  The thin blue line is
+  the best fit 3-planet model. We add in quadrature
+  the RV jitter term(s) listed in Table \ref{tab:params} with the
+  measurement uncertainties for all RVs.  {\bf b)} Residuals to the
+  best fit 3-planet model. {\bf c)} RVs phase-folded
+  to the ephemeris of planet b. The Keplerian orbital models for all
+  other planets (if any) have been subtracted.  The small point colors
+  and symbols are the same as in panel {\bf a}.  Red circles (if
+  present) are the same velocities binned in 0.08 units of orbital
+  phase.  The phase-folded model for planet b is shown as the blue
+  line.}
+\end{figure*}
+ 
+
+% Corner plot
+ 
+\begin{figure*}[!h]
+\centering
+
+\includegraphics[height=8.0in,width=6.0in,keepaspectratio]{9826_radvel_corner.pdf}
+\caption{Posterior distributions for all free parameters.}
+\end{figure*} 
+
+% Corner plot for derived parameters
+ 
+\begin{figure*}[!h]
+\centering
+
+\includegraphics[height=8.0in,width=6.0in,keepaspectratio]{9826_radvel_corner_derived_pars.pdf}
+\caption{Posterior distributions for all derived parameters.}
+\end{figure*} 
+
+\lfoot{
+  \footnotesize{
+    Report produced by \texttt{RadVel} v1.4.11: 
+    \href{http://radvel.readthedocs.io}{http://radvel.readthedocs.io}
+  }
+}
+\end{document}
